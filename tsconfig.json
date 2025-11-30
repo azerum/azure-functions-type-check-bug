@@ -1,0 +1,22 @@
+{
+    "compilerOptions": {
+        "strict": true,
+
+        "target": "ES2024",
+
+        "module": "node16",
+        "moduleResolution": "node16",
+        "verbatimModuleSyntax": true,
+        "esModuleInterop": true,
+
+        "rootDir": "src",
+        "outDir": "dist",
+        "declaration": false,
+        "sourceMap": true,
+
+        // Note: does not help
+        "skipLibCheck": true,
+    },
+
+    "include": ["./src/**/*.ts"]
+}
